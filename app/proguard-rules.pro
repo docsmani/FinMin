@@ -1,0 +1,3 @@
+-keep class com.finmin.app.data.db.entity.** { *; }
+-keepattributes *Annotation*
+-dontwarn kotlin.**
